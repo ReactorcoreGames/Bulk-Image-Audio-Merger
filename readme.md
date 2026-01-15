@@ -1,12 +1,19 @@
 # Bulk Image and Audio Merger
 
+https://reactorcore.itch.io/bulk-image-and-audio-merger
+
+<img width="720" height="772" alt="!info_BulkImageAudioMerger (3)" src="https://github.com/user-attachments/assets/aa21c4b6-f3b2-4e8e-b31c-68537f4c0977" />
+
 A simple utility that automatically creates videos by pairing image files with audio files. Perfect for converting audio content like podcasts into a video format suitable for platforms like YouTube, especially when dealing with multiple files.
 
-Note: Requires FFmpeg to process audio/video, get it with this: https://reactorcore.itch.io/ffmpeg-to-path-installer
+**Note: Requires FFmpeg to process audio/video, get it with this:**
+- https://reactorcore.itch.io/ffmpeg-to-path-installer
 
 ## Purpose
 
-This tool was designed to simplify the process of converting audio files (like podcasts) into videos by automatically pairing them with static images you've prepared. Instead of manually creating each video, you can process multiple files at once and let the program handle the conversion automatically. Even if its 100s or 1000s of podcasts or audio mixes you want to youtubify.
+This tool was designed to simplify the process of converting audio files (like podcasts) into videos by automatically pairing them with static images you've prepared.
+
+Instead of manually creating each video, you can process multiple files at once and let the program handle the conversion automatically. Even if its 100s or 1000s of podcasts or audio mixes you want to youtubify.
 
 ## Key Features
 
@@ -22,6 +29,8 @@ This tool was designed to simplify the process of converting audio files (like p
 - Detailed error logging to error_log.txt
 
 ## How to Use
+
+<img width="731" height="751" alt="!info_BulkImageAudioMerger (1)" src="https://github.com/user-attachments/assets/a37f67bc-d773-4758-8c30-fa96acf3df2b" />
 
 1. The program will automatically create a folder named `images_and_audio_here` on first run.
 2. Place your audio files and corresponding images in this folder. Just dump them all there.
@@ -98,24 +107,23 @@ If you encounter any issues:
 - Detailed error logging with timestamps and full tracebacks
 - Output videos named after audio files for easy identification
 
---
+---
+
+## Author & Links
+
+If you like this, try my other stuff too!
+
+- Games, Tools: https://reactorcore.itch.io
+- Dev Blog: https://www.patreon.com/ReactorcoreGames
+- Links: http://www.reactorcoregames.com
+- mailto:reactorcoregames@gmail.com
 
 Enjoy!
-
-If you like it, try my other stuff too!
 - Reactorcore
 
-Free games, tools, design articles, assets and more:
-Games, Tools: https://reactorcore.itch.io
-Dev Blog: https://www.patreon.com/ReactorcoreGames
-Links: http://www.reactorcoregames.com
+---
 
-Contact (fastest and most direct):
-mailto:reactorcoregames@gmail.com
-
---
-
-Itch.io Infos:
+## Itch.io Infos:
 
 Title:
 Bulk Image and Audio Merger
